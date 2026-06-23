@@ -1,0 +1,14 @@
+# TODO: define services for the application stack
+# Requirements:
+#   - PostgreSQL 16 with database "ntx_delivery", user "ntx", password "ntx123"
+#   - Redis 7
+#   - Migration file db/migrations/001_init.sql must run automatically on first start
+#   - App service built from Dockerfile, must expose port 8080
+#   - All services must be on the same network so the app can reach postgres and redis by service name
+
+services:
+  # TODO: postgres service
+
+  # TODO: redis service
+
+  # TODO: app service
